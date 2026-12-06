@@ -84,6 +84,10 @@ The dashboard includes:
 - Model Performance
 - Inventory-related Insights
 
+ ## 📊 Power BI Dashboard Preview
+The following dashboard provides an interactive overview of product demand patterns and inventory analysis.
+![Power BI Dashboard](dashboard_overview.png)
+
 ## 🎯 Project Outcomes
 
 The project successfully demonstrates the application of Data Science and Machine Learning techniques to product demand forecasting.
@@ -146,6 +150,15 @@ Through this project, I gained practical experience in:
 - Data Visualization
 - Power BI Dashboard Development
 - Business Insights and Inventory Analysis
+
+## 📂 Dataset
+
+The project uses a historical inventory demand dataset
+containing 76,000 records and 16 features.
+
+Dataset File: Inventory GN.xlsx
+
+Download the dataset directly from this repository.
 
 
 
